@@ -1,4 +1,3 @@
-## Requirements ##
 To use all Shopclass features you need to fulfil a few requirements mentioned below with all the necessary requirements of osclass itself:
 
 * Shopclass theme needs at least PHP 7.1  and MySql with InnoDB support to function properly (Pretty commonly available).
